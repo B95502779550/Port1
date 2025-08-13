@@ -1,0 +1,248 @@
+ul li{
+    list-style-type: none;
+    padding: 10px;
+    margin: 5px;
+    background-color: #f0f0f0;
+    border-radius: 8px;
+}
+ul li a i{
+    margin-right: 8px;
+    color: #4CAF50;
+}
+nav ul{
+    background-color: #ef8b5a;
+    display: flex;
+    justify-content:space-around;
+    height: 50px;
+    width: 97%;
+    border-radius: 20px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    margin: 0;
+    
+}
+
+nav{
+    top: 0%;
+}
+.logo{
+    height: 50px;
+    width: 50px;
+    border-radius: 50%;
+    
+}
+li:hover{
+    background-color: rgb(106, 248, 144);
+    color:whitesmoke;
+    font-weight: 900;
+}
+
+li:active{
+    background-color:rgb(249, 160, 246);
+    color: dodgerblue;
+}
+main h1:hover{
+    color: darkturquoise;
+    cursor: pointer;  
+}
+main p{
+    font-size: 30px;
+    padding-left: 2%;
+    margin: 15px 0;
+}
+main p:hover{
+    color:darkturquoise ;
+    cursor: pointer;    
+}
+.nameimg{
+    height: 300px;
+    width: 95%;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(125, 118, 118, 0.6);
+    border:2px solid #4CAF50;
+    margin: 40px 0;
+    object-fit: cover;
+    padding: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background:url("bgimg2.jpeg") no-repeat center center;
+    background-size: cover;
+    font-size: large;
+    color: whitesmoke;
+}
+.name{
+    padding-left: 15px;
+    font-size: 1.3em;
+    margin-top: 18px;
+    display: inline-block;
+}
+.image1, img{
+    height: 315px;
+    width: 260px;
+    margin-left: 10%;
+    margin-top: 16px;
+}
+.about{
+    height: 300px;
+    width: 95%;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(132, 128, 128, 0.8);
+    border:2px solid rgb(202, 160, 219);
+    padding: 30px; 
+    margin-top: 50px;   
+    background: url("backgroundimg.webp") no-repeat;
+    background-size: cover;
+}
+p{
+    display: inline-block;
+}
+h2::first-letter {
+    font-size: 1.5em;
+    color: darkviolet;
+    font-weight: bold;
+}
+h2{
+    color: deeppink ;
+    font-size: 1.0  em;
+    margin-bottom: 10px;
+    border-bottom: 2px solid tomato;
+    padding-bottom: 5px;
+    cursor: pointer;
+}
+h3{
+    color: darkviolet;
+    font-size: 1.5em;
+    margin-bottom: 10px;
+    border-bottom: 2px solid rgb(195, 225, 20);
+    padding-bottom: 5px;
+    cursor: pointer;
+    display: inline-block;
+}
+h3::first-letter {
+    font-size: 1.5em;
+    color: rgb(7, 168, 217);
+    font-weight: bold;
+}
+.skills_section{
+    height: 480px;
+    width: 95%;
+    border-radius: 5px;
+    box-shadow: 0 4px 8px rgb(163, 157, 157);
+    border:2px solid #4CAF50;
+    padding: 30px;
+    margin: 40px 0;
+    display: inline-block;
+    margin-top: 50px;
+    background-size: cover;   
+    justify-content: space-between;
+    background: url("backgroundimg.webp") no-repeat;
+    background-size: cover;
+}
+.skills{
+    display:inline-block;
+    justify-content:space-around;
+    text-align: center;
+    margin-top: 0%;
+    height: 400px;
+    width: 200px;
+    border: 2px solid rgb(237, 9, 188);
+    vertical-align: middle;
+    border-radius: 60px;
+    padding-right: 20px;   
+    padding-left: 8px;
+}
+aside img{
+    height: 50px;
+    width: 50px;
+    margin: 10px;  
+    transform: translate(10px, 10px);
+}
+aside img:hover{
+    transform: scale(1.2);
+    transition: transform 0.5s ease;
+   
+}
+.proj{
+    display: inline-block;
+    width: 100%;
+    height: 101%;
+    border-radius: 5px;
+    box-shadow: 0 4px 8px rgb(130, 124, 124);
+    border:2px solid cadetblue; 
+    background: url("backgroundimg.webp") no-repeat;
+    background-size: cover;
+}
+.proj1{
+    display: inline-block;
+    width: 96.5%;
+    height: 50%;
+    border-radius: 5px;
+    box-shadow: 0 4px 8px rgb(118, 114, 114);
+    border:2px solid pink; 
+    padding: 20px;
+   
+}
+.proj2{
+    display: inline-block;
+    width: 96.5%;
+    height: 50%;
+    border-radius: 5px;
+    box-shadow: 0 4px 8px rgb(121, 118, 118);
+    border:2px solid gold; 
+    padding: 20px;
+}
+    
+.str{
+    color: darkviolet;
+    
+    font-size: 1.2em;
+}
+.str:hover{
+    font-size: 1.3em;
+    color: rgb(7, 168, 217);
+    font-weight: bold;
+}
+.education{
+    height: 400px;
+    width: 95%;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgb(124, 119, 119);
+    border:2px solid palevioletred;
+    padding: 30px; 
+    margin-top: 50px; 
+    background: url("backgroundimg.webp") no-repeat;
+    background-size: cover;  
+}
+footer{
+    height: 100px;
+    width: 100%;
+    border-radius: 5px;
+    box-shadow: 0 4px 8px rgb(104, 98, 98);
+   
+    color: whitesmoke;
+    text-align: center;
+    padding-top:60px;
+    background-color: gray; 
+    text:bold;
+    margin-top: 50px;
+    
+}
+.contact{
+    top: 60px;
+    right: 30px;
+    margin: 0;
+    height: 10px;
+    width: 10px;
+    position:fixed; 
+    color: whitesmoke; 
+    
+
+}
+
+.contact img{
+    height: 30px;
+    width:30px;
+}
